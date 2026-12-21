@@ -1,0 +1,14 @@
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\bin\Debug\net8.0\ClinicaTurnos.exe
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\bin\Debug\net8.0\ClinicaTurnos.deps.json
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\bin\Debug\net8.0\ClinicaTurnos.runtimeconfig.json
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\bin\Debug\net8.0\ClinicaTurnos.dll
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\bin\Debug\net8.0\ClinicaTurnos.pdb
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\obj\Debug\net8.0\ClinicaTurnos.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\obj\Debug\net8.0\ClinicaTurnos.AssemblyInfoInputs.cache
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\obj\Debug\net8.0\ClinicaTurnos.AssemblyInfo.cs
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\obj\Debug\net8.0\ClinicaTurnos.csproj.CoreCompileInputs.cache
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\obj\Debug\net8.0\ClinicaTurnos.dll
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\obj\Debug\net8.0\refint\ClinicaTurnos.dll
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\obj\Debug\net8.0\ClinicaTurnos.pdb
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\obj\Debug\net8.0\ClinicaTurnos.genruntimeconfig.cache
+C:\Users\ASUS-TUF\OneDrive - Universidad Catolica Santiago de Guayaquil\Escritorio\ClinicaTurnos\obj\Debug\net8.0\ref\ClinicaTurnos.dll
